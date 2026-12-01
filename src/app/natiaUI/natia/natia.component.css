@@ -266,7 +266,7 @@
   text-overflow: ellipsis;
   width: 100%;
   top: 1px;
-  left: 14px;
+  left: 20px;
   position: absolute;
   font-family: "robot-text";
 }
@@ -997,7 +997,7 @@ i.bell-icon {
   /* SOLID GOLD */
   animation: goldFloat 4s ease-in-out infinite;
   animation-delay: calc(var(--i) * 0.25s);
-  text-shadow: 0 0 6px rgba(212, 175, 55, 0.4), 0 0 14px rgba(212, 175, 55, 0.25);
+  text-shadow: 0 0 6px rgb(255, 255, 255), 0 0 14px rgb(255, 255, 253);
 }
 
 /* ===== SUBTLE MOTION ===== */
